@@ -1,0 +1,28 @@
+{
+  "name": "mailsendtool",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "cli": "node cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@langchain/mistralai": "^1.1.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "googleapis": "^172.0.0",
+    "langchain": "^1.4.2",
+    "mongoose": "^9.6.2",
+    "nodemailer": "^8.0.9",
+    "nodemon": "^3.1.14",
+    "readline-sync": "^1.4.10",
+    "zod": "^4.4.3"
+  }
+}
